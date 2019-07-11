@@ -1,3 +1,3 @@
 Aplikacija "Notes" podržava dodavanje, editiranje i brisanje bilješki.
 
-Početni zaslon:
+Početni zaslon
